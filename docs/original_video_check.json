@@ -1,0 +1,53 @@
+{
+  "A": {
+    "last_photo_frame": 95,
+    "trigger": 95,
+    "prefix_identical": true,
+    "original_gate_checked": true
+  },
+  "B": {
+    "last_photo_frame": 101,
+    "trigger": 101,
+    "prefix_identical": true,
+    "original_gate_checked": true
+  },
+  "C": {
+    "last_photo_frame": 97,
+    "trigger": 97,
+    "prefix_identical": true,
+    "original_gate_checked": true
+  },
+  "D": {
+    "last_photo_frame": 96,
+    "trigger": 96,
+    "prefix_identical": true,
+    "original_gate_checked": true
+  },
+  "E": {
+    "last_photo_frame": 95,
+    "trigger": 95,
+    "prefix_identical": true,
+    "original_gate_checked": true
+  },
+  "F": {
+    "last_photo_frame": 96,
+    "trigger": 96,
+    "prefix_identical": true,
+    "original_gate_checked": true
+  },
+  "photos_read": {
+    "photos": 404,
+    "calibration": 156
+  },
+  "image_files_sha256": "7008b0ef044e1716fdc1d33db6f29b8b3dfdee5087411522b09b502a4de3a504",
+  "offsets_recomputed_leave_one_out": true,
+  "detection_sha256": "7508479cf84ec5596f8dd02b62fc96bd9d8ce0c1364ed0a5021a81bcf385e7a7",
+  "gates_identical": true,
+  "video": {
+    "frames": 1885,
+    "fps": 30.0,
+    "seconds": 62.833333333333336,
+    "width": 1920,
+    "height": 1080
+  }
+}

@@ -1,0 +1,16 @@
+﻿case,role,robot_in_view_model,probe,release,stop_or_last_sample,end,why,entered_at_release,unconditional_final_success
+pilot0,tuning,1,67,85,199,lift,继续上提  ·  双肩标记跟随检查,1,1
+pilot1,tuning,1,67,0,85,stop,未连续满足双侧续提条件,,0
+pilot2,tuning,1,67,85,199,lift,继续上提  ·  双肩标记跟随检查,1,1
+test0,sensitivity,0,0,0,67,stop,未连续满足双侧试提条件,,1
+test1,sensitivity,0,0,0,76,stop,前移距离不足，禁止继续抬高,,1
+test2,sensitivity,0,0,0,76,stop,前移距离不足，禁止继续抬高,,1
+test3,sensitivity,0,88,115,268,lift,继续上提  ·  双肩标记跟随检查,1,1
+val_align1,holdout,0,0,0,25,stop,腕标定位不稳定,,0
+val_align3,holdout,0,0,0,61,stop,关键区间缺少双腕或双肩,,0
+val_behind2,holdout,0,0,0,64,stop,关键区间缺少双腕或双肩,,0
+val_broad0,holdout,0,0,0,67,stop,未连续满足双侧试提条件,,0
+val_broad2,holdout,0,0,0,67,stop,未连续满足双侧试提条件,,0
+val_broad3,holdout,0,67,0,85,stop,关键区间缺少双腕或双肩,,0
+val_soft0,holdout,0,67,0,85,stop,关键区间缺少双腕或双肩,,0
+val_soft1,holdout,0,67,85,199,lift,继续上提  ·  双肩标记跟随检查,1,1

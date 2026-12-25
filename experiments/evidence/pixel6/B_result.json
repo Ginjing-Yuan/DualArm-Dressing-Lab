@@ -1,0 +1,60 @@
+{
+  "name": "B",
+  "body": "B2",
+  "pattern": "BL",
+  "row": 8,
+  "grasp_mm": 184.191,
+  "trajectory": [
+    77,
+    -15,
+    -82,
+    4,
+    0,
+    17,
+    2,
+    -5
+  ],
+  "origin": [
+    0,
+    -1.0,
+    1.7
+  ],
+  "pitch_deg": 65.0,
+  "gate_source": "pixel6/gates.json",
+  "gate_requested": 0,
+  "trigger": 0,
+  "frames": 104,
+  "stop": "gate timeout",
+  "peak_pct": 9.800910949707031,
+  "sides": [
+    0,
+    0
+  ],
+  "entry": 0,
+  "thread": 0,
+  "exposed": [
+    false,
+    false
+  ],
+  "margin": [
+    -577.9178602857519,
+    -589.0701569823578
+  ],
+  "count": [
+    0,
+    0
+  ],
+  "hold_min": [
+    0,
+    0
+  ],
+  "success": false,
+  "lift_change": [
+    15,
+    9
+  ],
+  "approach_verified_frames": 104,
+  "motion_source": "same recorded unlifted approach",
+  "ik_from_verified_run": "preB",
+  "audit_from_verified_run": null
+}

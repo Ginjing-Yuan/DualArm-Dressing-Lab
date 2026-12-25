@@ -1,0 +1,59 @@
+{
+  "name": "B",
+  "baseline": 101,
+  "body": "B2",
+  "pattern": "BL",
+  "row": 8,
+  "grasp_mm": 184.191,
+  "trajectory": [
+    77,
+    -15,
+    -82,
+    4,
+    0,
+    17,
+    2,
+    -5
+  ],
+  "origin": [
+    0,
+    -1.15,
+    2.0
+  ],
+  "trigger": 101,
+  "frames": 266,
+  "stop": "finished",
+  "peak_pct": 9.800910949707031,
+  "sides": [
+    118,
+    119
+  ],
+  "entry": 119,
+  "thread": 170,
+  "exposed": [
+    true,
+    false
+  ],
+  "margin": [
+    5.077882273681111,
+    -20.827905109341515
+  ],
+  "count": [
+    24,
+    24
+  ],
+  "hold_min": [
+    9,
+    9
+  ],
+  "success": true,
+  "closest": 100,
+  "closest_mm": [
+    15.629400691418383,
+    14.521460500992788
+  ],
+  "lift_change": [
+    15,
+    9
+  ]
+}

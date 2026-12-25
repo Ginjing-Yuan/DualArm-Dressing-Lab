@@ -1,0 +1,61 @@
+{
+  "name": "C",
+  "body": "C2",
+  "pattern": "CL",
+  "row": 8,
+  "grasp_mm": 183.547,
+  "trajectory": [
+    78,
+    -18.3,
+    -36,
+    5.25,
+    2.65,
+    14,
+    6,
+    -16,
+    -9
+  ],
+  "origin": [
+    0,
+    -1.0,
+    1.7
+  ],
+  "pitch_deg": 65.0,
+  "gate_source": "curve6/gates.json",
+  "gate_requested": 97,
+  "trigger": 97,
+  "frames": 262,
+  "stop": "finished",
+  "peak_pct": 7.583105564117432,
+  "sides": [
+    111,
+    112
+  ],
+  "entry": 112,
+  "thread": 167,
+  "exposed": [
+    true,
+    false
+  ],
+  "margin": [
+    9.54474825458551,
+    -17.139743262666542
+  ],
+  "count": [
+    24,
+    24
+  ],
+  "hold_min": [
+    9,
+    9
+  ],
+  "success": true,
+  "lift_change": [
+    15,
+    9
+  ],
+  "approach_verified_frames": 97,
+  "motion_source": "resumed physics",
+  "ik_from_verified_run": null,
+  "audit_from_verified_run": null
+}

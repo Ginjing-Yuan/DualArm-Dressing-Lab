@@ -1,0 +1,13 @@
+﻿frame,landmark,x_mm,y_mm,z_mm
+1,R_placket_top,-13.961,-730.316,1495.699
+1,R_collar_tip,-62.0,-814.0,1420.0
+1,R_grasp_candidate,-20.614,-736.361,1489.549
+1,R_shoulder_mid,-151.0,-601.5,1553.507
+1,R_sleeve_cap,-217.0,-595.0,1539.0
+1,R_cuff_center,-302.0,-547.0,921.0
+1,L_placket_top,13.961,-730.316,1495.699
+1,L_collar_tip,62.0,-814.0,1420.0
+1,L_grasp_candidate,20.614,-736.358,1489.549
+1,L_shoulder_mid,151.0,-601.5,1553.507
+1,L_sleeve_cap,217.0,-595.0,1539.0
+1,L_cuff_center,302.0,-531.0,921.0

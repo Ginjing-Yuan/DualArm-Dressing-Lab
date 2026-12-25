@@ -1,0 +1,61 @@
+{
+  "name": "E",
+  "body": "E2",
+  "pattern": "EL",
+  "row": 8,
+  "grasp_mm": 188.557,
+  "trajectory": [
+    75,
+    -17,
+    -42,
+    5.15,
+    -5,
+    13,
+    4,
+    -25,
+    13
+  ],
+  "origin": [
+    0,
+    -1.0,
+    1.7
+  ],
+  "pitch_deg": 65.0,
+  "gate_source": "curve6/gates.json",
+  "gate_requested": 95,
+  "trigger": 95,
+  "frames": 260,
+  "stop": "finished",
+  "peak_pct": 9.445035457611084,
+  "sides": [
+    112,
+    114
+  ],
+  "entry": 114,
+  "thread": 170,
+  "exposed": [
+    false,
+    false
+  ],
+  "margin": [
+    1.9786158943078114,
+    -24.56483501108675
+  ],
+  "count": [
+    24,
+    24
+  ],
+  "hold_min": [
+    9,
+    9
+  ],
+  "success": true,
+  "lift_change": [
+    15,
+    9
+  ],
+  "approach_verified_frames": 95,
+  "motion_source": "resumed physics",
+  "ik_from_verified_run": null,
+  "audit_from_verified_run": null
+}

@@ -1,0 +1,19 @@
+{
+  "blender": "4.4.3",
+  "frames_checked": 262,
+  "source_hz": 90,
+  "playback_fps": 30,
+  "max_deviation_mm": {
+    "jacket": 0.00012446386115051868,
+    "seam": 7.721753559321255e-05,
+    "tcp": 0.00031872291154053496
+  },
+  "packed_images": 5,
+  "linked_libraries": 0,
+  "cameras": [
+    "Front | Dressing",
+    "Stereo_L",
+    "Stereo_R"
+  ],
+  "scene_bytes": 92192979
+}

@@ -1,0 +1,61 @@
+{
+  "name": "A",
+  "body": "A2",
+  "pattern": "AL",
+  "row": 8,
+  "grasp_mm": 180.499,
+  "trajectory": [
+    74,
+    -15.5,
+    -48,
+    0.8,
+    -5,
+    13,
+    4,
+    -30,
+    24
+  ],
+  "origin": [
+    0,
+    -1.0,
+    1.7
+  ],
+  "pitch_deg": 65.0,
+  "gate_source": "curve6/gates.json",
+  "gate_requested": 95,
+  "trigger": 95,
+  "frames": 260,
+  "stop": "finished",
+  "peak_pct": 9.90816354751587,
+  "sides": [
+    108,
+    110
+  ],
+  "entry": 110,
+  "thread": 159,
+  "exposed": [
+    true,
+    false
+  ],
+  "margin": [
+    10.645350463687864,
+    -1.4646642293538736
+  ],
+  "count": [
+    24,
+    24
+  ],
+  "hold_min": [
+    9,
+    9
+  ],
+  "success": true,
+  "lift_change": [
+    15,
+    9
+  ],
+  "approach_verified_frames": 95,
+  "motion_source": "resumed physics",
+  "ik_from_verified_run": null,
+  "audit_from_verified_run": null
+}

@@ -1,0 +1,1402 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="rohand_right">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.0594598205532223 -0.0015842856425926 0.0039525034897561"
+        rpy="0 0 0" />
+      <mass
+        value="0.39668" />
+      <inertia
+        ixx="1.74979E-04"
+        ixy="-8.54718E-06"
+        ixz="8.67700E-06"
+        iyy="2.31533E-04"
+        iyz="-3.19852E-06"
+        izz="3.59228E-04" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="if_slider_link">
+    <inertial>
+      <origin
+        xyz="-0.013831635575345 -0.0011545530684645 1.1122339508866E-06"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="3.01198E-08"
+        ixy="-1.84029E-08"
+        ixz="-2.46185E-11"
+        iyy="2.50121E-07"
+        iyz="-4.68732E-10"
+        izz="2.56920E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_slider_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_slider_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="if_slider_link"
+    type="prismatic">
+    <origin
+      xyz="-0.074395 -0.026653 -0.0060564"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="if_slider_link" />
+    <axis
+      xyz="0.99655 0.083049 0" />
+    <limit
+      lower="0"
+      upper="0.019"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="if_slider_abpart_link">
+    <inertial>
+      <origin
+        xyz="-0.010792647724601 0.00265319451394757 -0.000308383767089316"
+        rpy="0 0 0" />
+      <mass
+        value="0.00174" />
+      <inertia
+        ixx="7.41146E-09"
+        ixy="-1.10149E-09"
+        ixz="-3.03556E-09"
+        iyy="2.37714E-08"
+        iyz="-4.15102E-10"
+        izz="2.56737E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_slider_abpart_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_slider_abpart_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="if_slider_abpart_link"
+    type="continuous">
+    <origin
+      xyz="-0.02861 -0.0058839 -0.00030477"
+      rpy="0 0 0" />
+    <parent
+      link="if_slider_link" />
+    <child
+      link="if_slider_abpart_link" />
+    <axis
+      xyz="-0.082734 0.99276 0.087135" />
+  </joint>
+  <link
+    name="if_proximal_link">
+    <inertial>
+      <origin
+        xyz="-0.0180496830837503 0.00589050272117256 -0.0016252587541568"
+        rpy="0 0 0" />
+      <mass
+        value="0.01314" />
+      <inertia
+        ixx="7.11744E-07"
+        ixy="-7.93501E-08"
+        ixz="7.95909E-08"
+        iyy="1.57210E-06"
+        iyz="4.32214E-09"
+        izz="1.60530E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_proximal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_proximal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="if_proximal_link"
+    type="continuous">
+    <origin
+      xyz="-0.1124 -0.03777 0.001883"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="if_proximal_link" />
+    <axis
+      xyz="-0.082734 0.99276 0.087135" />
+  </joint>
+  <link
+    name="if_distal_link">
+    <inertial>
+      <origin
+        xyz="-0.0186866910849812 0.00656468989543482 -0.00500003873557305"
+        rpy="0 0 0" />
+      <mass
+        value="0.01826" />
+      <inertia
+        ixx="5.72502E-07"
+        ixy="-1.18215E-07"
+        ixz="-7.76380E-07"
+        iyy="2.82362E-06"
+        iyz="-4.92362E-08"
+        izz="2.67194E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_distal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_distal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="if_distal_link"
+    type="continuous">
+    <origin
+      xyz="-0.035686 -0.0031445 -0.0026473"
+      rpy="0 0 0" />
+    <parent
+      link="if_proximal_link" />
+    <child
+      link="if_distal_link" />
+    <axis
+      xyz="-0.082734 0.99276 0.087135" />
+  </joint>
+  <link
+    name="if_connecting_link">
+    <inertial>
+      <origin
+        xyz="-0.0154547065444537 0.00429075193695488 -0.00732542559443374"
+        rpy="0 0 0" />
+      <mass
+        value="0.0012" />
+      <inertia
+        ixx="3.04581E-08"
+        ixy="-5.53486E-09"
+        ixz="-5.99026E-08"
+        iyy="1.59707E-07"
+        iyz="-2.35240E-09"
+        izz="1.29887E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_connecting_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/if_connecting_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="if_connecting_link"
+    type="continuous">
+    <origin
+      xyz="-0.11996 -0.036485 0.0064667"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="if_connecting_link" />
+    <axis
+      xyz="-0.082734 0.99276 0.087135" />
+  </joint>
+  <link
+    name="mf_slider_link">
+    <inertial>
+      <origin
+        xyz="-0.013878589215898 -0.000185360259151651 2.0772729893842E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="2.862858E-08"
+        ixy="-2.897529E-09"
+        ixz="-8.872642E-11"
+        iyy="2.515751E-07"
+        iyz="-2.109144E-12"
+        izz="2.569642E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_slider_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_slider_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="mf_slider_link"
+    type="prismatic">
+    <origin
+      xyz="-0.076975 -0.010074 -0.0017885"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="mf_slider_link" />
+    <axis
+      xyz="0.99991 0.013228 0.00010039" />
+    <limit
+      lower="0"
+      upper="0.019"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="mf_slider_abpart_link">
+    <inertial>
+      <origin
+        xyz="-0.0105797055527552 0.00336041304794029 -0.000627111683056484"
+        rpy="0 0 0" />
+      <mass
+        value="0.00174" />
+      <inertia
+        ixx="7.35168E-09"
+        ixy="-2.17629E-10"
+        ixz="-3.09128E-09"
+        iyy="2.38239E-08"
+        iyz="-4.10500E-11"
+        izz="2.56810E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_slider_abpart_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_slider_abpart_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="mf_slider_abpart_link"
+    type="continuous">
+    <origin
+      xyz="-0.028951 -0.0038841 0"
+      rpy="0 0 0" />
+    <parent
+      link="mf_slider_link" />
+    <child
+      link="mf_slider_abpart_link" />
+    <axis
+      xyz="-0.013228 0.99991 7.2594E-05" />
+  </joint>
+  <link
+    name="mf_proximal_link">
+    <inertial>
+      <origin
+        xyz="-0.0196712052006721 0.00734062699292744 -0.00259302539500836"
+        rpy="0 0 0" />
+      <mass
+        value="0.01314" />
+      <inertia
+        ixx="7.64928E-07"
+        ixy="-1.63522E-08"
+        ixz="8.99873E-08"
+        iyy="2.00189E-06"
+        iyz="1.19143E-09"
+        izz="1.95154E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_proximal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_proximal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="mf_proximal_link"
+    type="continuous">
+    <origin
+      xyz="-0.11567 -0.018188 0.006807"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="mf_proximal_link" />
+    <axis
+      xyz="-0.013228 0.99991 7.2594E-05" />
+  </joint>
+  <link
+    name="mf_distal_link">
+    <inertial>
+      <origin
+        xyz="-0.0187159062113693 0.00651053186668944 -0.00360333975244769"
+        rpy="0 0 0" />
+      <mass
+        value="0.02231" />
+      <inertia
+        ixx="5.13565E-07"
+        ixy="-3.66619E-08"
+        ixz="-6.40844E-07"
+        iyy="3.46034E-06"
+        iyz="-6.69369E-09"
+        izz="3.44891E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_distal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_distal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="mf_distal_link"
+    type="continuous">
+    <origin
+      xyz="-0.040926 0.00035348 -0.0027079"
+      rpy="0 0 0" />
+    <parent
+      link="mf_proximal_link" />
+    <child
+      link="mf_distal_link" />
+    <axis
+      xyz="-0.013228 0.99991 7.2594E-05" />
+  </joint>
+  <link
+    name="mf_connecting_link">
+    <inertial>
+      <origin
+        xyz="-0.0178847893084422 0.00466439504695792 -0.00781702876841565"
+        rpy="0 0 0" />
+      <mass
+        value="0.0012" />
+      <inertia
+        ixx="2.86158E-08"
+        ixy="-2.37065E-09"
+        ixz="-6.87129E-08"
+        iyy="2.08165E-07"
+        iyz="-9.06924E-10"
+        izz="1.79740E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_connecting_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/mf_connecting_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="mf_connecting_link"
+    type="continuous">
+    <origin
+      xyz="-0.12313 -0.015587 0.011207"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="mf_connecting_link" />
+    <axis
+      xyz="-0.013228 0.99991 7.2594E-05" />
+  </joint>
+  <link
+    name="rf_slider_link">
+    <inertial>
+      <origin
+        xyz="-0.0138577099866242 0.000783240109712953 9.4562735732974E-08"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="2.93102E-08"
+        ixy="1.26451E-08"
+        ixz="-8.74662E-11"
+        iyy="2.50893E-07"
+        iyz="3.98069E-12"
+        izz="2.56964E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_slider_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_slider_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rf_slider_link"
+    type="prismatic">
+    <origin
+      xyz="-0.074498 0.007252 -0.0025334"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rf_slider_link" />
+    <axis
+      xyz="0.9984 -0.056557 9.5082E-05" />
+    <limit
+      lower="0"
+      upper="0.019"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="rf_slider_abpart_link">
+    <inertial>
+      <origin
+        xyz="-0.0103201446384482 0.00409029051149556 -0.000616318011104863"
+        rpy="0 0 0" />
+      <mass
+        value="0.00174" />
+      <inertia
+        ixx="7.39526E-09"
+        ixy="9.31140E-10"
+        ixz="-3.06790E-09"
+        iyy="2.37740E-08"
+        iyz="1.73622E-10"
+        izz="2.56873E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_slider_abpart_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_slider_abpart_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rf_slider_abpart_link"
+    type="continuous">
+    <origin
+      xyz="-0.029152 -0.0018551 0"
+      rpy="0 0 0" />
+    <parent
+      link="rf_slider_link" />
+    <child
+      link="rf_slider_abpart_link" />
+    <axis
+      xyz="0.056557 0.9984 7.942E-05" />
+  </joint>
+  <link
+    name="rf_proximal_link">
+    <inertial>
+      <origin
+        xyz="-0.0170399835117028 0.008577218731606 -0.0022620810008822"
+        rpy="0 0 0" />
+      <mass
+        value="0.01314" />
+      <inertia
+        ixx="7.07324E-07"
+        ixy="4.93058E-08"
+        ixz="7.97787E-08"
+        iyy="1.57631E-06"
+        iyz="-4.53364E-09"
+        izz="1.60551E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_proximal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_proximal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rf_proximal_link"
+    type="continuous">
+    <origin
+      xyz="-0.11367 0.001857 0.0060623"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rf_proximal_link" />
+    <axis
+      xyz="0.056557 0.9984 7.942E-05" />
+  </joint>
+  <link
+    name="rf_distal_link">
+    <inertial>
+      <origin
+        xyz="-0.0176161555862342 0.00863806039183797 -0.00568724449639809"
+        rpy="0 0 0" />
+      <mass
+        value="0.01834" />
+      <inertia
+        ixx="5.78546E-07"
+        ixy="1.29949E-07"
+        ixz="-7.83156E-07"
+        iyy="2.83409E-06"
+        iyz="4.60447E-08"
+        izz="2.68202E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_distal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_distal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rf_distal_link"
+    type="continuous">
+    <origin
+      xyz="-0.035767 0.0020263 -0.0026255"
+      rpy="0 0 0" />
+    <parent
+      link="rf_proximal_link" />
+    <child
+      link="rf_distal_link" />
+    <axis
+      xyz="0.056557 0.9984 7.942E-05" />
+  </joint>
+  <link
+    name="rf_connecting_link">
+    <inertial>
+      <origin
+        xyz="-0.0147430647284838 0.00574362787107162 -0.00778287530349062"
+        rpy="0 0 0" />
+      <mass
+        value="0.0012" />
+      <inertia
+        ixx="3.08585E-08"
+        ixy="7.31819E-09"
+        ixz="-6.00317E-08"
+        iyy="1.59547E-07"
+        iyz="3.40307E-09"
+        izz="1.29646E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_connecting_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/rf_connecting_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="rf_connecting_link"
+    type="continuous">
+    <origin
+      xyz="-0.12092 0.0049721 0.010462"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="rf_connecting_link" />
+    <axis
+      xyz="0.056557 0.9984 7.942E-05" />
+  </joint>
+  <link
+    name="lf_slider_link">
+    <inertial>
+      <origin
+        xyz="-0.0137830612026878 0.00163667322868803 4.23116876112784E-07"
+        rpy="0 0 0" />
+      <mass
+        value="0.0032" />
+      <inertia
+        ixx="3.17095E-08"
+        ixy="2.61905E-08"
+        ixz="-3.33012E-11"
+        iyy="2.48537E-07"
+        iyz="4.71266E-10"
+        izz="2.56927E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_slider_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_slider_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lf_slider_link"
+    type="prismatic">
+    <origin
+      xyz="-0.070846 0.024185 -0.0050529"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lf_slider_link" />
+    <axis
+      xyz="0.99301 -0.11803 8.2704E-05" />
+    <limit
+      lower="0"
+      upper="0.019"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="lf_slider_abpart_link">
+    <inertial>
+      <origin
+        xyz="-0.0100490137875516 0.00464019203587344 -0.00104957635421961"
+        rpy="0 0 0" />
+      <mass
+        value="0.00174" />
+      <inertia
+        ixx="7.58302E-09"
+        ixy="1.64504E-09"
+        ixz="-3.24591E-09"
+        iyy="2.36789E-08"
+        iyz="5.41571E-10"
+        izz="2.55946E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_slider_abpart_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_slider_abpart_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lf_slider_abpart_link"
+    type="continuous">
+    <origin
+      xyz="-0.029209 -4.0109E-05 0.00030326"
+      rpy="0 0 0" />
+    <parent
+      link="lf_slider_link" />
+    <child
+      link="lf_slider_abpart_link" />
+    <axis
+      xyz="0.11759 0.98923 -0.08715" />
+  </joint>
+  <link
+    name="lf_proximal_link">
+    <inertial>
+      <origin
+        xyz="-0.0147962357853259 0.00917743804808117 -0.00300240557219596"
+        rpy="0 0 0" />
+      <mass
+        value="0.01078" />
+      <inertia
+        ixx="5.78746E-07"
+        ixy="6.00171E-08"
+        ixz="1.87767E-08"
+        iyy="1.06262E-06"
+        iyz="7.53760E-10"
+        izz="1.10372E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_proximal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_proximal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lf_proximal_link"
+    type="continuous">
+    <origin
+      xyz="-0.11038 0.022014 0.0041735"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lf_proximal_link" />
+    <axis
+      xyz="0.11759 0.98923 -0.08715" />
+  </joint>
+  <link
+    name="lf_distal_link">
+    <inertial>
+      <origin
+        xyz="-0.0100218479799011 0.00833350887381993 -0.00553301006284393"
+        rpy="0 0 0" />
+      <mass
+        value="0.01464" />
+      <inertia
+        ixx="2.20124E-07"
+        ixy="3.01730E-08"
+        ixz="-1.01999E-07"
+        iyy="5.73070E-07"
+        iyz="1.55773E-08"
+        izz="6.19971E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_distal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_distal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lf_distal_link"
+    type="continuous">
+    <origin
+      xyz="-0.031559 0.0034498 -0.0034245"
+      rpy="0 0 0" />
+    <parent
+      link="lf_proximal_link" />
+    <child
+      link="lf_distal_link" />
+    <axis
+      xyz="0.11759 0.98923 -0.08715" />
+  </joint>
+  <link
+    name="lf_connecting_link">
+    <inertial>
+      <origin
+        xyz="-0.0127597088897377 0.00578680430370245 -0.00775506988696062"
+        rpy="0 0 0" />
+      <mass
+        value="0.0012" />
+      <inertia
+        ixx="3.23148E-08"
+        ixy="7.08011E-09"
+        ixz="-5.43824E-08"
+        iyy="1.31663E-07"
+        iyz="3.67450E-09"
+        izz="1.00512E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_connecting_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/lf_connecting_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="lf_connecting_link"
+    type="continuous">
+    <origin
+      xyz="-0.11738 0.025941 0.0083209"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="lf_connecting_link" />
+    <axis
+      xyz="0.11759 0.98923 -0.08715" />
+  </joint>
+  <link
+    name="th_root_link">
+    <inertial>
+      <origin
+        xyz="-0.0181653033705998 -0.006137687481117 -0.00621049437186357"
+        rpy="0 0 0" />
+      <mass
+        value="0.02017" />
+      <inertia
+        ixx="1.78882E-06"
+        ixy="-7.38308E-07"
+        ixz="-1.67784E-07"
+        iyy="1.83455E-06"
+        iyz="-2.71904E-07"
+        izz="2.07066E-06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_root_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_root_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="th_root_link"
+    type="revolute">
+    <origin
+      xyz="-0.025193 -0.019558 -0.018539"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="th_root_link" />
+    <axis
+      xyz="0.97616 0.01293 0.21667" />
+    <limit
+      lower="0"
+      upper="1.57"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="th_proximal_link">
+    <inertial>
+      <origin
+        xyz="-0.0204390378926562 -0.0120871755145228 0.00335414340698235"
+        rpy="0 0 0" />
+      <mass
+        value="0.04588" />
+      <inertia
+        ixx="6.35496E-06"
+        ixy="-5.60399E-06"
+        ixz="-2.69999E-06"
+        iyy="1.36384E-05"
+        iyz="-1.24739E-06"
+        izz="1.78959E-05" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_proximal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_proximal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="th_proximal_link"
+    type="continuous">
+    <origin
+      xyz="-0.024954 -0.021343 -0.016243"
+      rpy="0 0 0" />
+    <parent
+      link="th_root_link" />
+    <child
+      link="th_proximal_link" />
+    <axis
+      xyz="-0.21669 0 0.97624" />
+  </joint>
+  <link
+    name="th_slider_link">
+    <inertial>
+      <origin
+        xyz="-0.00926657693655221 -0.00600783676519899 -0.00205714738144441"
+        rpy="0 0 0" />
+      <mass
+        value="0.00435" />
+      <inertia
+        ixx="2.15572E-07"
+        ixy="-1.16870E-07"
+        ixz="-1.25297E-08"
+        iyy="2.51911E-07"
+        iyz="-2.59414E-08"
+        izz="2.69252E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_slider_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_slider_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="th_slider_link"
+    type="prismatic">
+    <origin
+      xyz="-0.0046289 -0.005005 0.0068599"
+      rpy="0 0 0" />
+    <parent
+      link="th_proximal_link" />
+    <child
+      link="th_slider_link" />
+    <axis
+      xyz="-0.76077 -0.62667 -0.16887" />
+    <limit
+      lower="0"
+      upper="0.010"
+      effort="0"
+      velocity="0" />
+  </joint>
+  <link
+    name="th_connecting_link">
+    <inertial>
+      <origin
+        xyz="-0.00506312918485401 -0.00240239494349306 0.00350321467425465"
+        rpy="0 0 0" />
+      <mass
+        value="0.00073" />
+      <inertia
+        ixx="6.53168E-09"
+        ixy="-2.94102E-09"
+        ixz="-1.01790E-09"
+        iyy="1.10194E-08"
+        iyz="-6.52795E-10"
+        izz="1.08916E-08" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_connecting_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_connecting_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="th_connecting_link"
+    type="continuous">
+    <origin
+      xyz="-0.025 -0.021619 -0.010261"
+      rpy="0 0 0" />
+    <parent
+      link="th_slider_link" />
+    <child
+      link="th_connecting_link" />
+    <axis
+      xyz="-0.21669 0 0.97624" />
+  </joint>
+  <link
+    name="th_distal_link">
+    <inertial>
+      <origin
+        xyz="-0.00267755960294424 -0.0097919145388656 0.00729584143287598"
+        rpy="0 0 0" />
+      <mass
+        value="0.00864" />
+      <inertia
+        ixx="4.69198E-07"
+        ixy="-5.55733E-08"
+        ixz="2.99586E-08"
+        iyy="4.25262E-07"
+        iyz="-1.31181E-08"
+        izz="3.37858E-07" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_distal_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://ap002/meshes_r/th_distal_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="th_distal_link"
+    type="continuous">
+    <origin
+      xyz="-0.045842 -0.023497 -0.010227"
+      rpy="0 0 0" />
+    <parent
+      link="th_proximal_link" />
+    <child
+      link="th_distal_link" />
+    <axis
+      xyz="-0.21669 0 0.97624" />
+  </joint>
+</robot>

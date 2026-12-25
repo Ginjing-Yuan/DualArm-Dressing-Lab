@@ -1,0 +1,60 @@
+{
+  "name": "E",
+  "baseline": 0,
+  "body": "E2",
+  "pattern": "EL",
+  "row": 8,
+  "grasp_mm": 188.557,
+  "trajectory": [
+    75,
+    -17,
+    -42,
+    5.15,
+    -5,
+    13,
+    4,
+    -25,
+    13
+  ],
+  "origin": [
+    0,
+    -1.15,
+    2.0
+  ],
+  "trigger": 95,
+  "frames": 260,
+  "stop": "finished",
+  "peak_pct": 9.445035457611084,
+  "sides": [
+    112,
+    114
+  ],
+  "entry": 114,
+  "thread": 170,
+  "exposed": [
+    false,
+    false
+  ],
+  "margin": [
+    1.9786158943078114,
+    -24.56483501108675
+  ],
+  "count": [
+    24,
+    24
+  ],
+  "hold_min": [
+    9,
+    9
+  ],
+  "success": true,
+  "closest": 94,
+  "closest_mm": [
+    13.690461596874925,
+    13.134400812424673
+  ],
+  "lift_change": [
+    15,
+    9
+  ]
+}

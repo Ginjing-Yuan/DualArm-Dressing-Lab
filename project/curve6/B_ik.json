@@ -1,0 +1,57 @@
+{
+  "input": "B.npz",
+  "frames": 266,
+  "fps": 90.0,
+  "arms": [
+    {
+      "side": "R",
+      "orientation_source": "patch",
+      "max_tcp_mm": 1.7813768766680856e-07,
+      "max_target_deg": 3.1945284701301985e-06,
+      "max_command_deg": 71.49697615567173,
+      "max_patch_deg": 3.1945284701301985e-06,
+      "peak_joint_speed_rad_s": 4.505436621253345,
+      "joint_speed_fraction": 0.9010873242506691,
+      "peak_xz_slide_m_s": [
+        0.6155279577279561,
+        0.9812540856844225
+      ],
+      "speed_violation_frames": [],
+      "min_slide_xz_mm": [
+        -745.9999430508922,
+        687.9098786340833
+      ],
+      "max_slide_xz_mm": [
+        -379.63290633774216,
+        1570.2051628817662
+      ],
+      "patch_error_over_1deg_frames": []
+    },
+    {
+      "side": "L",
+      "orientation_source": "patch",
+      "max_tcp_mm": 2.2152110881536888e-07,
+      "max_target_deg": 4.00455336570039e-06,
+      "max_command_deg": 69.49019896268507,
+      "max_patch_deg": 4.00455336570039e-06,
+      "peak_joint_speed_rad_s": 4.846675426107628,
+      "joint_speed_fraction": 0.9693350852215256,
+      "peak_xz_slide_m_s": [
+        0.6391554944625739,
+        0.7052228752222299
+      ],
+      "speed_violation_frames": [],
+      "min_slide_xz_mm": [
+        414.32555209261216,
+        1055.1048562580877
+      ],
+      "max_slide_xz_mm": [
+        745.9992422093698,
+        1593.1237660981935
+      ],
+      "patch_error_over_1deg_frames": []
+    }
+  ],
+  "reference": "fit6/nero_fit.ROT at 127 deg on the same two rest patches. +Z rotation, R negative, L positive. Patch target is a rigid least-squares fit. Tool-to-patch registration is assumed, not measured.",
+  "scope": "NERO FK, joint travel, joint speeds and slide travel. Slide speeds reported only. No finger contact, collision or load validation. One-based frame numbers."
+}

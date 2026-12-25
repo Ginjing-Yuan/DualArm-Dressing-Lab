@@ -31,3 +31,4 @@ project/curve6/*.png
 project/curve6/*.mp4
 project/curve6/movie_preview/
 project/**/cache/
+wheels/

@@ -1,0 +1,61 @@
+{
+  "name": "C",
+  "body": "C2",
+  "pattern": "CL",
+  "row": 8,
+  "grasp_mm": 183.547,
+  "trajectory": [
+    78,
+    -18.3,
+    -36,
+    5.25,
+    2.65,
+    14,
+    6,
+    -16,
+    -9
+  ],
+  "origin": [
+    0,
+    -1.0,
+    1.7
+  ],
+  "pitch_deg": 65.0,
+  "gate_source": "pixel6/gates.json",
+  "gate_requested": 0,
+  "trigger": 0,
+  "frames": 101,
+  "stop": "gate timeout",
+  "peak_pct": 7.583105564117432,
+  "sides": [
+    0,
+    0
+  ],
+  "entry": 0,
+  "thread": 0,
+  "exposed": [
+    false,
+    false
+  ],
+  "margin": [
+    -546.9426332036969,
+    -575.9284898580493
+  ],
+  "count": [
+    0,
+    0
+  ],
+  "hold_min": [
+    0,
+    0
+  ],
+  "success": false,
+  "lift_change": [
+    15,
+    9
+  ],
+  "approach_verified_frames": 101,
+  "motion_source": "same recorded unlifted approach",
+  "ik_from_verified_run": "preC",
+  "audit_from_verified_run": null
+}

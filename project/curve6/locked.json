@@ -1,0 +1,8 @@
+{
+  "curve6\\detection.json": "7508479cf84ec5596f8dd02b62fc96bd9d8ce0c1364ed0a5021a81bcf385e7a7",
+  "curve6\\gates.json": "1b36165b91f1e1263a2fd9f6f67bbc492d733cb4dec0fc3089b0726f4ba433e1",
+  "curve6\\controller.py": "b4ebf1197105ebe224906f6b16271814f03e7001e69fc361db972abcef247873",
+  "pixel6\\pixels.py": "3c87fb27ca701bc4e8101a315d97514ec97b5afae13542053c19aba0f4550a14",
+  "pixel6\\imagecal.py": "88c4c5a645fb4646bb57ad35976a968b5d6afec55c3c5230dce3959799f842ac",
+  "pixel6\\hand_offsets.json": "d3f2821ff10b1cb536ec17ed4895e3e01ba352cb30f3e1519e6c52ca7aaf26d6"
+}

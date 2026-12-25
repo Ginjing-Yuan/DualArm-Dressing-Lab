@@ -1,0 +1,60 @@
+{
+  "name": "D",
+  "baseline": 96,
+  "body": "D2",
+  "pattern": "DL",
+  "row": 8,
+  "grasp_mm": 185.79,
+  "trajectory": [
+    72,
+    -20,
+    -43,
+    4,
+    -5,
+    13,
+    5,
+    -27,
+    26
+  ],
+  "origin": [
+    0,
+    -1.15,
+    2.0
+  ],
+  "trigger": 96,
+  "frames": 261,
+  "stop": "finished",
+  "peak_pct": 9.391260147094727,
+  "sides": [
+    112,
+    114
+  ],
+  "entry": 114,
+  "thread": 169,
+  "exposed": [
+    true,
+    false
+  ],
+  "margin": [
+    6.548028393741134,
+    0.6383985515900914
+  ],
+  "count": [
+    24,
+    24
+  ],
+  "hold_min": [
+    9,
+    9
+  ],
+  "success": true,
+  "closest": 95,
+  "closest_mm": [
+    13.163794955639574,
+    15.116195646561636
+  ],
+  "lift_change": [
+    15,
+    9
+  ]
+}

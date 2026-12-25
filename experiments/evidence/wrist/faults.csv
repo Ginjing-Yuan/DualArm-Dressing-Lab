@@ -1,0 +1,13 @@
+﻿case,fault,probe,release,last,state,why
+pilot0,missing,67,0,82,stop,关键区间缺少双腕或双肩
+pilot0,motion,67,0,70,stop,腕标偏移超过 15 mm
+pilot0,wrist,0,0,25,stop,腕标定位不稳定
+pilot0,sync,67,0,73,stop,图像时间间隔异常
+pilot1,missing,67,0,82,stop,关键区间缺少双腕或双肩
+pilot1,motion,67,0,70,stop,腕标偏移超过 15 mm
+pilot1,wrist,0,0,25,stop,腕标定位不稳定
+pilot1,sync,67,0,73,stop,图像时间间隔异常
+pilot2,missing,67,0,82,stop,关键区间缺少双腕或双肩
+pilot2,motion,67,0,70,stop,腕标偏移超过 15 mm
+pilot2,wrist,0,0,25,stop,腕标定位不稳定
+pilot2,sync,67,0,73,stop,图像时间间隔异常

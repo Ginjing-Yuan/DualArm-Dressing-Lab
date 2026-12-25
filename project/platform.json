@@ -1,0 +1,6 @@
+{
+  "x_travel_mm": 1500,
+  "z_travel_mm": 1200,
+  "min_height_mm": 500,
+  "adapter_mm": 12
+}

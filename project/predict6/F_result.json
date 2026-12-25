@@ -1,0 +1,60 @@
+{
+  "name": "F",
+  "baseline": 96,
+  "body": "F2",
+  "pattern": "FL",
+  "row": 8,
+  "grasp_mm": 185.836,
+  "trajectory": [
+    74,
+    -15.5,
+    -48,
+    0.8,
+    -5,
+    13,
+    4,
+    -30,
+    24
+  ],
+  "origin": [
+    0,
+    -1.15,
+    2.0
+  ],
+  "trigger": 96,
+  "frames": 261,
+  "stop": "finished",
+  "peak_pct": 8.700156211853027,
+  "sides": [
+    112,
+    114
+  ],
+  "entry": 114,
+  "thread": 170,
+  "exposed": [
+    false,
+    false
+  ],
+  "margin": [
+    4.758084838536236,
+    -6.524317553169956
+  ],
+  "count": [
+    24,
+    24
+  ],
+  "hold_min": [
+    9,
+    9
+  ],
+  "success": true,
+  "closest": 95,
+  "closest_mm": [
+    12.474765262036058,
+    12.358765569962515
+  ],
+  "lift_change": [
+    15,
+    9
+  ]
+}
