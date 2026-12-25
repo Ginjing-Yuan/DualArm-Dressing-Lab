@@ -2,7 +2,9 @@
 
 **如何只凭正面双目图像判断何时能够提起夹克，让静止、半握拳的双手进入两侧袖窿？** 本项目保留了从单点检测到局部曲线跟踪的同图对照、六体型穿衣仿真和下一轮人模台架实验设计。
 
-[研究提案 PDF](docs/Proposal.pdf)　[可编辑 Word](docs/Proposal.docx)　[实验工作簿](experiments/ExperimentLedger.xlsx)　[实验索引](experiments/README.md)　[63 秒视频](media/curve6_Compare.mp4)　[完整运行包](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/latest)
+[三页提案 PDF](docs/Proposal.pdf)　[可编辑 Word](docs/Proposal.docx)　[实验工作簿](experiments/ExperimentLedger.xlsx)　[实验索引](experiments/README.md)　[63 秒视频](media/curve6_Compare.mp4)　[完整运行包](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/tag/v1.0)
+
+提案于 v1.1 精简为五节，见[新版汇报材料](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/tag/v1.1)。场景、程序和实验数据沿用 v1.0，完整运行包中保留当时的六页提案。
 
 ![C 组双臂刚贯通夹克袖筒](media/C_167.png)
 
@@ -17,7 +19,7 @@
 ## 不安装 Python 也能看
 
 1. 用阅读器打开 [Proposal.pdf](docs/Proposal.pdf)，再看 [六组对比](media/curve6_Compare.mp4)。[旧方案视频](media/pixel6_Compare.mp4)保留了 B、C 未触发的过程。
-2. 需要查看场景或重算时，从 [私有 Release](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/latest) 下载完整运行包并解压。**仅克隆源码或使用 GitHub 自动生成的 Source code 压缩包不含大型数据、场景与本机依赖。**
+2. 需要查看场景或重算时，从 [私有 Release](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/tag/v1.0) 下载完整运行包并解压。**仅克隆源码或使用 GitHub 自动生成的 Source code 压缩包不含大型数据、场景与本机依赖。**
 3. 用 Blender 4.4.3 打开 `scenes/C_Dressing.blend`，按空格播放。查看第 97、112、167、262 帧。90 Hz 采样以 30 fps 慢放。场景内嵌人体和贴图，保存已求解动画。修改材料后需重新仿真。[场景及镜头说明](tools/scene_build/README.md)
 4. `scenes/Stereo_C.blend` 仅为第 76 至 101 帧的接近观测。第 97 帧后它继续接近，完整场景则开始提拉。另保留早期成功的 Wear、Twill120 和双臂基础场景、ForwardDown 两份 CoppeliaSim 参考文件。以 [场景清单](scenes/README.md) 为准。
 
