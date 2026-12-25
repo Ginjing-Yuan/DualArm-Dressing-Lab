@@ -2,9 +2,23 @@
 
 **如何只凭正面双目图像判断何时能够提起夹克，让静止、半握拳的双手进入两侧袖窿？** 本项目保留了从单点检测到局部曲线跟踪的同图对照、六体型穿衣仿真和下一轮人模台架实验设计。
 
-[三页提案 PDF](docs/Proposal.pdf)　[可编辑 Word](docs/Proposal.docx)　[实验工作簿](experiments/ExperimentLedger.xlsx)　[实验索引](experiments/README.md)　[63 秒视频](media/curve6_Compare.mp4)　[完整运行包](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/tag/v1.0)
+[完整提案 PDF](Proposal.pdf)　[可编辑 Word](Proposal.docx)　[逐文件索引](FileIndex.html)　[三页汇报稿](docs/Proposal.pdf)　[实验工作簿](experiments/ExperimentLedger.xlsx)　[63 秒视频](media/curve6_Compare.mp4)
 
-提案于 v1.1 精简为五节，见[新版汇报材料](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/tag/v1.1)。场景、程序和实验数据沿用 v1.0，完整运行包中保留当时的六页提案。
+## 完整版快速开始
+
+根目录提案的第 1–3 页是研究正文，第 4–5 页是运行说明，第 6–18 页介绍程序、图片、模型与依赖，第 19–25 页整理历史实验。双击本地 `FileIndex.html` 可检索全部 1,058 个交付文件的用途。输入 `photos/C/097` 可同时找到 C 组触发帧的左右图。
+
+- 已拿到 `DressingLab-Full-v1.2.zip` 时，解压一次即可使用。
+- 从私有 GitHub 下载时，先解压 [v1.0 完整运行包](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/download/v1.0/DressingLab-Full-v1.0.zip)，再将 [v1.2 提案与说明更新包](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/download/v1.2/DressingLab-Guide-v1.2.zip) 解压到同一父目录，合并 `DressingLab` 并覆盖同名文件。请使用刚解压的副本，避免覆盖自己改过的文档。两种获取方式得到相同的文件与校验清单。
+- 在 Windows x64 安装 64 位 CPython 3.12。进入同时包含 `Setup.cmd`、`Run.cmd` 和 `wheels` 的文件夹，在资源管理器地址栏输入 `powershell` 并回车。依次运行下面三行。
+
+```powershell
+.\Setup.cmd
+.\Run.cmd integrity
+.\Run.cmd all --jobs 2
+```
+
+**双击 Run.cmd 只复核视觉判定。** 完整运行看到 `Finished: all` 后，打开 [结果汇总](project/curve6/summary.csv) 和 `project/curve6/Compare.mp4`。根目录 `media/` 里的演示副本保持原样。首次校验应通过 1,057 个文件，清单自身不计入。重新计算会更新同名结果，建议保留压缩包。
 
 ![C 组双臂刚贯通夹克袖筒](media/C_167.png)
 
@@ -18,16 +32,16 @@
 
 ## 不安装 Python 也能看
 
-1. 用阅读器打开 [Proposal.pdf](docs/Proposal.pdf)，再看 [六组对比](media/curve6_Compare.mp4)。[旧方案视频](media/pixel6_Compare.mp4)保留了 B、C 未触发的过程。
-2. 需要查看场景或重算时，从 [私有 Release](https://github.com/Ginjing-Yuan/DualArm-Dressing-Lab/releases/tag/v1.0) 下载完整运行包并解压。**仅克隆源码或使用 GitHub 自动生成的 Source code 压缩包不含大型数据、场景与本机依赖。**
+1. 用阅读器打开 [Proposal.pdf](Proposal.pdf)，再看 [六组对比](media/curve6_Compare.mp4)。[旧方案视频](media/pixel6_Compare.mp4)保留了 B、C 未触发的过程。
+2. 需要查看场景或重算时，按本页顶部的说明解压完整包。**仅克隆源码或使用 GitHub 自动生成的 Source code 压缩包不含大型数据、场景与本机依赖。**
 3. 用 Blender 4.4.3 打开 `scenes/C_Dressing.blend`，按空格播放。查看第 97、112、167、262 帧。90 Hz 采样以 30 fps 慢放。场景内嵌人体和贴图，保存已求解动画。修改材料后需重新仿真。[场景及镜头说明](tools/scene_build/README.md)
 4. `scenes/Stereo_C.blend` 仅为第 76 至 101 帧的接近观测。第 97 帧后它继续接近，完整场景则开始提拉。另保留早期成功的 Wear、Twill120 和双臂基础场景、ForwardDown 两份 CoppeliaSim 参考文件。以 [场景清单](scenes/README.md) 为准。
 
-## 在 Windows 复算
+## 分步复算和可选检查
 
 完整包按 **Windows x64、64 位 CPython 3.12** 制作。安装 Python 时勾选 Windows 启动器或将 Python 加入 PATH。在独立工作目录解压，建议选择短路径并预留 5 GB。仿真不连接实际硬件。安装脚本只在当前目录的 .venv 内使用随包离线依赖。生成文件会更新项目内的同名派生结果，需要保留初始包时请在副本上运行。
 
-在解压后含 Run.cmd 的根目录打开 PowerShell。按以下顺序复核。
+如需分步排查，可在同一个 PowerShell 窗口按以下顺序执行。已完成 all 时无需重复运行。
 
 ```powershell
 .\Setup.cmd
@@ -56,7 +70,8 @@
 
 |路径|内容|
 |---|---|
-|docs/|提案、独立复核、成像与人模台架记录表|
+|Proposal.pdf、Proposal.docx、FileIndex.html|含运行附录的完整提案与离线用途索引。GitHub 网页中可直接读 PDF，HTML 请下载后用浏览器打开|
+|docs/|三页提案、独立复核、成像与人模台架记录表|
 |experiments/|分类工作簿、19 个阶段的记录摘存。历史说明中部分旧视频或已删除的场景不在包内，以工作簿和实际文件清单为准|
 |project/curve6/|[识别算法](project/curve6/controller.py)、[提拉仿真](project/curve6/motion.py)、[离线评分](project/curve6/score.py)、[噪声试验](project/curve6/sensitivity.py)、[视频生成](project/curve6/movie.py)、[复核](project/curve6/verify.py)|
 |project/pixel6/|原单点法、固定双目标定、454 张场景图像与 156 张手型标定照片。完整包已无损重编码，逐张比对像素一致，文件字节摘要随编码变化|
